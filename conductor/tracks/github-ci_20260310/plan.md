@@ -13,11 +13,11 @@
 ## Phase 2: GitHub Action Implementation
 ### Goal: Create and configure the CI workflow.
 
-- [~] Task: Create `.github/workflows/test.yml`.
-    - [ ] Define triggers for `push` and `pull_request`.
-    - [ ] Configure the build matrix for Emacs versions (28.1, 28.2, 29.1, snapshot).
-    - [ ] Add steps to checkout code, setup Emacs, and run `make test`.
-- [ ] Task: Verify the workflow structure and triggers.
+- [x] Task: Create `.github/workflows/test.yml`. [51c2eaa]
+    - [x] Define triggers for `push` and `pull_request`.
+    - [x] Configure the build matrix for Emacs versions (28.1, 28.2, 29.1, snapshot).
+    - [x] Add steps to checkout code, setup Emacs, and run `make test`.
+- [x] Task: Verify the workflow structure and triggers. [51c2eaa]
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: GitHub Action Implementation' (Protocol in workflow.md)
 
 ## Phase 3: Final Verification
