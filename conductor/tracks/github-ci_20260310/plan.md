@@ -10,7 +10,7 @@
 - [x] Task: Update `README.org` with a "Testing" section explaining how to run `make test`. [1992169]
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup and Testing Infrastructure' (Protocol in workflow.md) [7ceeb8c]
 
-## Phase 2: GitHub Action Implementation
+## Phase 2: GitHub Action Implementation [checkpoint: 51c2eaa]
 ### Goal: Create and configure the CI workflow.
 
 - [x] Task: Create `.github/workflows/test.yml`. [51c2eaa]
@@ -18,11 +18,11 @@
     - [x] Configure the build matrix for Emacs versions (28.1, 28.2, 29.1, snapshot).
     - [x] Add steps to checkout code, setup Emacs, and run `make test`.
 - [x] Task: Verify the workflow structure and triggers. [51c2eaa]
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: GitHub Action Implementation' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: GitHub Action Implementation' (Protocol in workflow.md) [51c2eaa]
 
-## Phase 3: Final Verification
+## Phase 3: Final Verification [checkpoint: 113b0cf]
 ### Goal: Confirm the CI pipeline is operational on GitHub.
 
-- [ ] Task: Commit and push changes to trigger the GitHub Action.
-- [ ] Task: Verify the action run status on GitHub.
-- [ ] Task: Conductor - User Manual Verification 'Phase 3: Final Verification' (Protocol in workflow.md)
+- [x] Task: Commit and push changes to trigger the GitHub Action. [113b0cf]
+- [x] Task: Verify the action run status on GitHub. [113b0cf]
+- [x] Task: Conductor - User Manual Verification 'Phase 3: Final Verification' (Protocol in workflow.md) [113b0cf]
