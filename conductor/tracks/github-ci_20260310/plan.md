@@ -1,0 +1,27 @@
+# Implementation Plan: Automated CI with GitHub Actions
+
+## Phase 1: Environment Setup and Testing Infrastructure
+### Goal: Ensure the test command is well-defined and works locally.
+
+- [ ] Task: Create a `Makefile` to define `make test` as requested.
+    - [ ] Add `test` target that runs Emacs in batch mode with `ert`.
+    - [ ] Ensure all necessary files (`gptel-magit.el`, `gptel-magit-tests.el`) are loaded.
+- [ ] Task: Manually verify `make test` works locally.
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup and Testing Infrastructure' (Protocol in workflow.md)
+
+## Phase 2: GitHub Action Implementation
+### Goal: Create and configure the CI workflow.
+
+- [ ] Task: Create `.github/workflows/test.yml`.
+    - [ ] Define triggers for `push` and `pull_request`.
+    - [ ] Configure the build matrix for Emacs versions (28.1, 28.2, 29.1, snapshot).
+    - [ ] Add steps to checkout code, setup Emacs, and run `make test`.
+- [ ] Task: Verify the workflow structure and triggers.
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: GitHub Action Implementation' (Protocol in workflow.md)
+
+## Phase 3: Final Verification
+### Goal: Confirm the CI pipeline is operational on GitHub.
+
+- [ ] Task: Commit and push changes to trigger the GitHub Action.
+- [ ] Task: Verify the action run status on GitHub.
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Final Verification' (Protocol in workflow.md)
