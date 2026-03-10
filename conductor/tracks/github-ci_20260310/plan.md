@@ -6,7 +6,7 @@
 - [x] Task: Create a `Makefile` to define `make test` as requested. [fce6c6c]
     - [ ] Add `test` target that runs Emacs in batch mode with `ert`.
     - [ ] Ensure all necessary files (`gptel-magit.el`, `gptel-magit-tests.el`) are loaded.
-- [ ] Task: Manually verify `make test` works locally.
+- [x] Task: Manually verify `make test` works locally. [6f323b1]
 - [ ] Task: Update `README.org` with a "Testing" section explaining how to run `make test`.
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup and Testing Infrastructure' (Protocol in workflow.md)
 
