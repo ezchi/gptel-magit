@@ -14,3 +14,5 @@
 - **Ert:** Emacs' built-in regression testing framework (standard for elisp projects).
 - **Buttercup:** (Optional) Behavioral testing framework for Emacs Lisp.
 - **package-lint:** A tool for linting Emacs Lisp packages to ensure they follow MELPA conventions.
+- **Makefile:** Standard entry point for local testing and dependency management.
+- **GitHub Actions:** Automated CI pipeline for cross-version testing (Emacs 28.1, 28.2, 29.1, snapshot).
