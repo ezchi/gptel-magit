@@ -20,5 +20,6 @@ test: setup
 	$(EMACS) -Q -batch -L . \
 		--eval "(require 'package)" \
 		--eval "(package-initialize)" \
+		--eval "(package-activate-all)" \
 		-l gptel-magit-tests.el \
 		-f ert-run-tests-batch-and-exit
