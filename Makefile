@@ -7,7 +7,7 @@ setup:
 		(require 'package) \
 		(setq package-check-signature nil) \
 		(setq url-http-attempt-keepalives nil) \
-		(add-to-list 'package-archives '(\"melpa\" . \"https://melpa.org/packages/\") t) \
+		(setq package-archives '((\"melpa\" . \"https://melpa.org/packages/\") (\"gnu\" . \"https://elpa.gnu.org/packages/\"))) \
 		(condition-case err \
 			(progn \
 				(package-initialize) \
