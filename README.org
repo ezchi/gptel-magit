@@ -43,3 +43,14 @@ explanation by pressing =d= (to invoke the diff action), and then =x=.
 
 Prompts, and some other options can be customised, see
 `customize-group magit-gptel`.
+
+* Testing
+
+The test suite can be run using =make test=:
+
+#+begin_src shell
+  make test
+#+end_src
+
+This requires =magit= and =gptel= to be available in your Emacs load
+path.
