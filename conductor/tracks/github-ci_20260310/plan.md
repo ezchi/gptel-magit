@@ -3,7 +3,7 @@
 ## Phase 1: Environment Setup and Testing Infrastructure
 ### Goal: Ensure the test command is well-defined and works locally.
 
-- [ ] Task: Create a `Makefile` to define `make test` as requested.
+- [x] Task: Create a `Makefile` to define `make test` as requested. [fce6c6c]
     - [ ] Add `test` target that runs Emacs in batch mode with `ert`.
     - [ ] Ensure all necessary files (`gptel-magit.el`, `gptel-magit-tests.el`) are loaded.
 - [ ] Task: Manually verify `make test` works locally.
