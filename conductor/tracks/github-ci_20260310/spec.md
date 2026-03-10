@@ -14,6 +14,8 @@ Implement a GitHub Action to automatically run the test suite for `gptel-magit` 
   - Install dependencies (`magit`, `gptel`, `git-commit`).
   - Run the `ert` tests defined in `gptel-magit-tests.el`.
   - Use `make test` as the entry point for testing (if applicable) or a direct Emacs batch command.
+- **Documentation:**
+  - Update `README.org` with clear instructions on how to run tests locally using the new infrastructure.
 
 ## Non-Functional Requirements
 - **Speed:** CI should complete within a few minutes.
@@ -24,6 +26,7 @@ Implement a GitHub Action to automatically run the test suite for `gptel-magit` 
 - [ ] The CI pipeline successfully triggers on push.
 - [ ] The CI pipeline runs tests against multiple Emacs versions.
 - [ ] The CI status is reported back to GitHub (green/red).
+- [ ] `README.org` contains a "Testing" section with local execution steps.
 
 ## Out of Scope
 - Integration with external LLM services (tests must use mocks).
