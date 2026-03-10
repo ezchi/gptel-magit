@@ -5,6 +5,7 @@ EMACS ?= emacs
 setup:
 	$(EMACS) -Q -batch --eval " \
 		(require 'package) \
+		(setq package-user-dir (expand-file-name \"elpa\" default-directory)) \
 		(setq package-check-signature nil) \
 		(setq url-http-attempt-keepalives nil) \
 		(setq package-archives '((\"melpa\" . \"https://melpa.org/packages/\") (\"gnu\" . \"https://elpa.gnu.org/packages/\"))) \
@@ -19,6 +20,7 @@ setup:
 test: setup
 	$(EMACS) -Q -batch -L . \
 		--eval "(require 'package)" \
+		--eval "(setq package-user-dir (expand-file-name \"elpa\" default-directory))" \
 		--eval "(package-initialize)" \
 		--eval "(package-activate-all)" \
 		-l gptel-magit-tests.el \
