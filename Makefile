@@ -5,12 +5,16 @@ EMACS ?= emacs
 setup:
 	$(EMACS) -Q -batch --eval " \
 		(require 'package) \
+		(setq package-check-signature nil) \
+		(setq url-http-attempt-keepalives nil) \
 		(add-to-list 'package-archives '(\"melpa\" . \"https://melpa.org/packages/\") t) \
-		(package-initialize) \
-		(unless (and (package-installed-p 'magit) (package-installed-p 'gptel)) \
-		  (package-refresh-contents) \
-		  (package-install 'magit) \
-		  (package-install 'gptel))"
+		(condition-case err \
+			(progn \
+				(package-initialize) \
+				(package-refresh-contents) \
+				(package-install 'magit) \
+				(package-install 'gptel)) \
+			(error (message \"Error during setup: %s\" (error-message-string err)) (kill-emacs 1)))"
 
 test: setup
 	$(EMACS) -Q -batch -L . \
